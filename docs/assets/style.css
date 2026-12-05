@@ -226,6 +226,89 @@ nav.primary a.active { color: var(--accent-ink); background: var(--accent-bg); }
 }
 .theme-toggle:hover { border-color: var(--accent); }
 
+/* ---- Mobile hamburger nav ---- */
+
+.nav-toggle,
+.menu-theme-toggle { display: none; }
+
+@media (max-width: 640px) {
+  .js-nav .nav-wrap { flex-wrap: wrap; align-content: flex-start; gap: 0.5rem; }
+  .js-nav .brand { margin-right: auto; }
+
+  /* Theme toggle moves into the menu on mobile */
+  .js-nav .nav-wrap > .theme-toggle { display: none; }
+
+  /* Open menu takes over the whole screen */
+  .js-nav.nav-locked { overflow: hidden; }
+  .js-nav .site-header.nav-open {
+    position: fixed;
+    inset: 0;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    background: var(--bg);
+    backdrop-filter: none;
+    border-bottom: none;
+  }
+
+  .js-nav .nav-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    padding: 0;
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--text);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .js-nav .nav-toggle:hover { border-color: var(--accent); }
+
+  .js-nav nav.primary {
+    display: none;
+    order: 3;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    margin-top: 0.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .js-nav .site-header.nav-open nav.primary { display: flex; }
+
+  .js-nav nav.primary a,
+  .js-nav .dropdown-toggle { font-size: 1.2rem; padding: 0.75rem 0.85rem; }
+
+  /* Toolbox is a plain link on mobile: no caret, no sub-menu */
+  .js-nav .dropdown::after,
+  .js-nav .dropdown-toggle .caret,
+  .js-nav .dropdown .dropdown-menu,
+  .js-nav .dropdown:hover .dropdown-menu,
+  .js-nav .dropdown:focus-within .dropdown-menu { display: none; }
+  .js-nav .dropdown-toggle { width: 100%; }
+
+  .js-nav .menu-theme-toggle {
+    display: block;
+    margin-top: 0.75rem;
+    padding: 0.75rem 0.85rem;
+    font: inherit;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-align: left;
+    color: var(--text-muted);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+  }
+  .js-nav .menu-theme-toggle:hover { border-color: var(--accent); }
+}
+
 /* ---- Layout ---- */
 
 main {

@@ -3,11 +3,11 @@
 The thoughts and tools [Patrick Bagley](https://github.com/Patrickjbagley) relies on as a product
 manager, published as a small static site.
 
-**Site:** https://patrickjbagley.github.io/ProductManagementToolbox/
+**Site:** https://patrickjbagley.github.io/
 
 The published site lives in [`docs/`](docs) and is served by GitHub Pages from the `main` branch.
 Much of the content started life in this repository's
-[wiki](https://github.com/Patrickjbagley/ProductManagementToolbox/wiki).
+[wiki](https://github.com/Patrickjbagley/patrickjbagley.github.io/wiki).
 
 ## Structure
 

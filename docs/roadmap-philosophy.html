@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap Philosophy — Product Toolbox</title>
+<meta name="description" content="An outcome-oriented approach to roadmapping: now/next/later, backlog, and validation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="mark">🧰</span> Product Toolbox</a>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="toolbox.html" class="dropdown-toggle active">Toolbox <span class="caret">▾</span></a>
+        <div class="dropdown-menu">
+          <a href="toolbox.html">All templates</a>
+          <a href="roadmap-philosophy.html" class="active">Roadmap</a>
+          <a href="prioritization.html">Prioritization</a>
+          <a href="lean-experiment-starter-pack.html">Lean Starter Pack</a>
+          <a href="story-writing.html">Story Writing</a>
+          <a href="mvps.html">MVPs</a>
+        </div>
+      </div>
+      <a href="thoughts.html">Thoughts</a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</header>
+
+<main>
+  <p class="page-kicker">Product Toolbox Template</p>
+  <h1>Outcome-Oriented Roadmap</h1>
+
+  <h2>Goal of a roadmap</h2>
+  <ul>
+    <li>Visibly communicate the value of what we want to achieve while maintaining flexibility in how we implement.</li>
+    <li>Ensure alignment across PM, PD, PE, and stakeholders on the priority of work — the most valuable outcomes are prioritized first.</li>
+    <li><strong>Focus on outcomes first</strong> — before a column is added to a roadmap, we should understand the value of the work to the business and to the user. Articulate the value of the outcome; it's far less important how we solve a problem (the output) and far more critical that the problem we solve has a high impact on the user's success. From here, we can prioritize outputs against one another.</li>
+  </ul>
+
+  <h2>Why &ldquo;Now, Next, Later&rdquo;?</h2>
+  <p>Rather than tying ourselves to strict deadlines, we use Now, Next, and Later. Loosely structured as:</p>
+  <ul>
+    <li><strong>Now:</strong> Work actively being worked on by Product Engineers.</li>
+    <li><strong>Next:</strong> Work Engineers will pick up soon. PMs are typically still writing stories and gathering metrics, but the entire team has decided the best course of action.</li>
+    <li><strong>Later:</strong> Work Product Designers are working to understand better — mocks, user interviews, surveys, and observations happen during this phase.</li>
+  </ul>
+  <p>
+    The <strong>Backlog</strong> is a helpful tool to ensure desired outcomes aren't forgotten (though a truly
+    &ldquo;lean&rdquo; PM might argue that if it's that important, you won't be able to forget it!).
+  </p>
+  <p>
+    The <strong>Validation</strong> section is where delivered work sits while we continue to measure its
+    success. Not every solution will be successful, and that's okay, given they're lean slices.
+  </p>
+
+  <h2>Simple template</h2>
+  <img src="https://github.com/user-attachments/assets/d8fd1633-4770-434f-afe5-45ff8730d9f1" alt="Now / Next / Later / Backlog / Validation roadmap template">
+
+  <h3>Outcomes</h3>
+  <p>Outcomes should mention the goal, and never the output.</p>
+  <ul>
+    <li><strong>Bad outcome:</strong> Users have a button that takes them to X place so they can get Y info.</li>
+    <li><strong>Good outcome:</strong> Users spend less time on [task] because Y info is more readily available.</li>
+  </ul>
+
+  <h3>Metrics</h3>
+  <p>Metrics are a trackable, measurable value used to confirm the outcome has been achieved.</p>
+  <ul>
+    <li><strong>Bad metric:</strong> Fewer users ask for this feature.</li>
+    <li><strong>Good metric:</strong> [Subsection of total user group] takes 25% less time (&minus;5 min) to complete [task]. Current avg. time to complete is 20 min.</li>
+  </ul>
+
+  <h3>Epics</h3>
+  <p>
+    Epics are collections of stories that together achieve your outcome. Ideally, this maps to your ticket
+    management platform (e.g., JIRA) so developers can quickly find associated story tickets. The naming of
+    an epic should also be easily understood by stakeholders.
+  </p>
+  <ul>
+    <li>
+      Bad epics:
+      <ul>
+        <li>Add button to the homepage hero (too specific!)</li>
+        <li>Homepage (too broad!)</li>
+      </ul>
+    </li>
+    <li><strong>Good epic:</strong> Homepage Hero Engagement Enhancements 2024</li>
+  </ul>
+</main>
+
+<footer>
+  Product Toolbox compiled by Patrick Bagley
+</footer>
+
+<script src="assets/theme.js"></script>
+</body>
+</html>

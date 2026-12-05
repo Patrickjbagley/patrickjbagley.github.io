@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Story Writing — Product Toolbox</title>
+<meta name="description" content="A user story and acceptance criteria template, plus the bug template, and why this format works.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="index.html"><span class="mark">🧰</span> Product Toolbox</a>
+    <nav class="primary">
+      <a href="index.html">Home</a>
+      <div class="dropdown">
+        <a href="toolbox.html" class="dropdown-toggle active">Toolbox <span class="caret">▾</span></a>
+        <div class="dropdown-menu">
+          <a href="toolbox.html">All templates</a>
+          <a href="roadmap-philosophy.html">Roadmap</a>
+          <a href="prioritization.html">Prioritization</a>
+          <a href="lean-experiment-starter-pack.html">Lean Starter Pack</a>
+          <a href="story-writing.html" class="active">Story Writing</a>
+          <a href="mvps.html">MVPs</a>
+        </div>
+      </div>
+      <a href="thoughts.html">Thoughts</a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</header>
+
+<main>
+  <p class="page-kicker">Product Toolbox Template</p>
+  <h1>Story Writing</h1>
+
+  <h2>Goal of a story</h2>
+  <p>
+    A user story is a commitment to resolve a singular goal, used as a compass to ensure PM, PD, and PE
+    alignment on the important aspects of that goal. Write stories only when you need them — in Lean, you
+    want to keep ticketing systems free of potential work so the team stays focused on only the most
+    important things it has committed to tackling.
+  </p>
+  <p>
+    Stories are the beginning of conversations; they're not meant to be 100% detailed or complete, and
+    should leave room for engineers to make decisions in the code.
+  </p>
+
+  <h2>Templates</h2>
+  <h3>User story</h3>
+  <div class="template">
+    <p>
+      <strong>As a</strong> [user type]<br>
+      <strong>I want to</strong> [outcome]<br>
+      <strong>So that</strong> [measurable impact]
+    </p>
+    <blockquote>
+      <p>Optional: make this a problem statement instead by adding<br>
+      <strong>But</strong> [current pain point]<br>
+      <strong>Which results in</strong> [measurable negative impact]</p>
+    </blockquote>
+
+    <h4 style="margin:1rem 0 0.4rem">Notes</h4>
+    <p>[TBD]</p>
+
+    <h4 style="margin:1rem 0 0.4rem">Acceptance criteria</h4>
+    <p>
+      [Scenario 1]<br>
+      <strong>GIVEN</strong> [environment variables are true]<br>
+      <strong>WHEN</strong> [user takes specific action]<br>
+      <strong>THEN</strong> [user sees specific outcome]
+    </p>
+    <p>
+      [Scenario 2]<br>
+      <strong>GIVEN</strong> [environment variables are true]<br>
+      <strong>WHEN</strong> [user takes specific action]<br>
+      <strong>THEN</strong> [user sees specific outcome]
+    </p>
+  </div>
+
+  <h3>Bugs</h3>
+  <div class="template">
+    <h4 style="margin-top:0">Problem statement</h4>
+    <p>
+      <strong>As a</strong> [user type]<br>
+      <strong>I want to</strong> [outcome]<br>
+      <strong>So that</strong> [measurable impact]<br>
+      <strong>But</strong> [current pain point]<br>
+      <strong>Which results in</strong> [measurable negative impact]
+    </p>
+
+    <h4 style="margin:1rem 0 0.4rem">Notes</h4>
+    <p>[TBD]</p>
+
+    <h4 style="margin:1rem 0 0.4rem">Steps to recreate</h4>
+    <ol>
+      <li>Step one (usually includes a URL to navigate to)</li>
+      <li>Step two</li>
+      <li>
+        Step three
+        <ul>
+          <li><strong>Expectation:</strong> [expectation]</li>
+          <li><strong>Reality:</strong> [result of the bug]</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+
+  <h2>Why we use this format</h2>
+  <p>
+    We kick off a story with a <strong>user story</strong> to keep everyone focused on the outcome the user
+    needs to succeed. It does not focus on outputs; a user doesn't need a feature, they typically need to
+    do something easier/faster/clearer.
+  </p>
+  <p>
+    By the time we're writing a story, the solution should have had team buy-in, typically resulting in a
+    mock by design. The mock and additional implementation details can be placed in the <strong>Notes</strong>
+    for reference.
+  </p>
+  <p>
+    <strong>Acceptance criteria</strong> are instructions to your future self to prove the application is
+    in a state that meets the user's goals. ACs are written in Gherkin syntax and should be written from the
+    user's perspective; this results in very clear, outcome-based requirements that confirm the user's need
+    is solved. While the typical syntax is &ldquo;GIVEN, WHEN, THEN,&rdquo; you can use &ldquo;AND&rdquo; or
+    drop the &ldquo;WHEN&rdquo; if the output doesn't require user action. For example:
+  </p>
+  <ul>
+    <li>GIVEN I am looking at the live pageviews dashboard at (URL)</li>
+    <li>WHEN someone new visits a page (example URL)</li>
+    <li>THEN I see the pageviews go up by one on the pageviews dashboard.</li>
+  </ul>
+  <blockquote>
+    <p><strong>Patrick note:</strong> Including URLs not only speeds up your testing process, it also
+    enables others to test for you if you're out of office, keeping your team moving!</p>
+  </blockquote>
+</main>
+
+<footer>
+  Product Toolbox compiled by Patrick Bagley
+</footer>
+
+<script src="assets/theme.js"></script>
+</body>
+</html>

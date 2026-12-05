@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demystifying Post Types, Taxonomies, and Tags — Product Toolbox</title>
+<meta name="description" content="Understanding the architecture of your content management system doesn't require a degree in computer science. Post types, taxonomies, and tags, explained with a trip to the grocery store.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="../index.html"><span class="mark">🧰</span> Product Toolbox</a>
+    <nav class="primary">
+      <a href="../index.html">Home</a>
+      <div class="dropdown">
+        <a href="../toolbox.html" class="dropdown-toggle">Toolbox <span class="caret">▾</span></a>
+        <div class="dropdown-menu">
+          <a href="../toolbox.html">All templates</a>
+          <a href="../roadmap-philosophy.html">Roadmap</a>
+          <a href="../prioritization.html">Prioritization</a>
+          <a href="../lean-experiment-starter-pack.html">Lean Starter Pack</a>
+          <a href="../story-writing.html">Story Writing</a>
+          <a href="../mvps.html">MVPs</a>
+        </div>
+      </div>
+      <a href="../thoughts.html" class="active">Thoughts</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</header>
+
+<main>
+  <p class="page-kicker">Thoughts</p>
+  <h1>Demystifying Post Types, Taxonomies, and Tags</h1>
+  <p class="thought-date">April 12, 2021</p>
+  <p class="post-credit">Originally written for Engage &middot; Artwork by Ryan Slater</p>
+
+  <p>
+    Before beginning a new website project, we use questionnaires and interviews to ensure we understand
+    all expectations and potential hurdles. The phrase &ldquo;I just want to be able to publish a blog
+    post without needing a degree in computer science&rdquo; is not only a common thread in my stakeholder
+    interviews, but an incredibly reasonable request.
+  </p>
+  <p>
+    A website is a place to host your content, and I'm a firm believer that posting your content online
+    should be simpler than creating the content itself. Understanding the architecture of your content
+    management system (CMS) can seem overwhelming. I'm here to dispel that myth and demystify how we begin
+    framing the CMS architecture with a familiar analogy: a trip to the grocery store.
+  </p>
+
+  <h2>What is a content management system?</h2>
+  <p>
+    As the name suggests, it's the place that houses and organizes all content for your website. Common
+    content management systems include WordPress, Drupal, Wix, Squarespace or even Shopify!
+  </p>
+
+  <h2>Post Types</h2>
+  <p>
+    First, we have to know what the grocery store offers. It sells oranges, bread, beans, coffee, and so
+    many other types of food. However, food placed throughout the store without a cohesive sense of
+    organization would be incredibly frustrating. To alleviate that frustration, we start with a primary
+    organization: aisles or sections. We have produce, frozen foods, refrigerated foods, dry goods, and
+    more. Items that are more similar than they are different can go into the same aisle/section &mdash;
+    for instance, hamburger buns and tortillas both fit into the &ldquo;bread&rdquo; section.
+  </p>
+  <p>
+    Your CMS is no different &mdash; it offers events, staff bios, press releases, blogs, etc. From there,
+    post types become our primary organization (or &lsquo;aisles&rsquo;). Items like press releases and
+    blogs that are dependent on time and have the same elements (i.e., featured image, title, date,
+    author, post content) share more in common than they don't, and can both fit under
+    &ldquo;Posts.&rdquo; Items that are not time-dependent &mdash; such as an &ldquo;About&rdquo; Page
+    &mdash; can slide under &ldquo;Pages.&rdquo; Staff pages are also not time-dependent but tend to be
+    far more rigid in content and display, typically resulting in their own &ldquo;People&rdquo; post
+    type.
+  </p>
+
+  <h2>Taxonomies</h2>
+  <p>
+    We see secondary organizations coming to fruition within the aisles themselves. In the frozen aisle,
+    the ice cream will be separated from the frozen meat, which is divided again from the frozen
+    vegetables. On a CMS, this secondary organization is achieved through taxonomies. Under
+    &ldquo;Posts,&rdquo; we might have a &ldquo;Categories&rdquo; taxonomy that separates blogs, press
+    releases, podcasts and in-the-news posts.
+  </p>
+
+  <figure>
+    <img src="../assets/images/taxonomies-orange.png" alt="An illustrated orange and orange slice, each labeled with a different taxonomy: Flavor (sweet), Origin (Florida, USA), and Produce Type (fruit)." width="1024" height="575">
+  </figure>
+
+  <p>
+    Unlike the physical limitations of grocery store organization, taxonomies can span across post types.
+    For example, in a grocery store, you might wish to have a secondary organization of flavor profile
+    with subsections of &ldquo;sweet,&rdquo; &ldquo;salty,&rdquo; or &ldquo;sour.&rdquo; Ever had a sweet
+    tooth, but didn't know what you wanted to eat? Being able to organize everything as &ldquo;sweet&rdquo;
+    would drastically narrow your search and show things like ice cream, fruits, sodas, and muffins,
+    helping you find the perfect item quickly! If you have a website that talks about policies, you may
+    want a &ldquo;Policy Topics&rdquo; section that you could apply to posts on that policy, people who
+    are experts in that policy, and events with a focus on that policy. This is made possible with
+    taxonomies.
+  </p>
+  <blockquote>
+    <p>
+      <strong>An easy way to figure out if something should be a taxonomy</strong> is to ask yourself,
+      &ldquo;Will I want to filter my content or group my content by this?&rdquo; If so, nine times out of
+      ten, the answer is yes!
+    </p>
+  </blockquote>
+
+  <h2>Tags</h2>
+  <p>
+    I often see tags presenting one of the biggest hurdles to the organization on a CMS. Back when
+    searching the internet was new, tags were a sure-fire way to tell a search engine about the content on
+    your page. If I used a &ldquo;vegetable&rdquo; tag, and someone searched for &ldquo;vegetable,&rdquo; I
+    would have been more likely to rank higher in search results. But anyone can add a tag without
+    oversight, which results in multiples of the same tag, misspelling tags, or using different names for
+    the same thing, such as &ldquo;Vegetables&rdquo; and &ldquo;Veggies.&rdquo; It quickly becomes
+    challenging to find and regulate content! Nowadays, the only remaining use for tags is as a third form
+    of grouping akin to hashtags on Instagram.
+  </p>
+  <p>
+    Typically, we advise against using tags when possible. They can still be useful in cases such as
+    temporarily grouping similar content. In a grocery store, this might be the end-of-aisle display with
+    &ldquo;Everything you need for pizza dinner,&rdquo; whereas on a website it could be &ldquo;Our
+    favorite posts from this year.&rdquo; If you plan on reusing a tag over time, my advice is typically to
+    make a taxonomy instead.
+  </p>
+
+  <h2>TLDR;</h2>
+  <p>
+    Different people organizing the same content can come up with different organizational structures, but
+    the fundamentals remain constant: <strong>Post types</strong> are your primary organization, and
+    similar pieces of content can fit under one post type like aisles/sections in a grocery store.
+    <strong>Taxonomies</strong> are a secondary organization, separating content with shared elements under
+    one post type (e.g. blogs and press releases) or grouping items across post types (e.g. content
+    relating to a specific policy issue). <strong>Tags</strong> are a third form of grouping that, when
+    misused, can result in your content appearing disorganized and difficult to maintain. When framed this
+    way, organizing your website's structure becomes a much less daunting task!
+  </p>
+
+  <a class="back-link" href="../thoughts.html">← Back to all thoughts</a>
+</main>
+
+<footer>
+  Product Toolbox compiled by Patrick Bagley
+</footer>
+
+<script src="../assets/theme.js"></script>
+</body>
+</html>

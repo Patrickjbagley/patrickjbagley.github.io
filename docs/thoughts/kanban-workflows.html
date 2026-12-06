@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kanban Workflows — Product Toolbox</title>
+<meta name="description" content="Push processes versus Kanban pull processes, why bottlenecks are easier to spot when work is pulled, and how to set up Kanban boards with WIP limits, similarly sized tickets, and throughput and takt time.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%B0%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="brand" href="../index.html"><span class="mark">🧰</span> Product Toolbox</a>
+    <nav class="primary">
+      <a href="../index.html">Home</a>
+      <div class="dropdown">
+        <a href="../toolbox/" class="dropdown-toggle">Toolbox <span class="caret">▾</span></a>
+        <div class="dropdown-menu">
+          <a href="../toolbox/">All templates</a>
+          <a href="../toolbox/roadmap-philosophy.html">Roadmap</a>
+          <a href="../toolbox/prioritization.html">Prioritization</a>
+          <a href="../toolbox/lean-experiment-starter-pack.html">Lean Starter Pack</a>
+          <a href="../toolbox/story-writing.html">Story Writing</a>
+          <a href="../toolbox/mvps.html">MVPs</a>
+          <a href="../toolbox/visioning-exercise.html">Visioning</a>
+        </div>
+      </div>
+      <a href="../thoughts/" class="active">Thoughts</a>
+      <a href="../about.html">About</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </div>
+</header>
+
+<main>
+  <p class="page-kicker">Thoughts</p>
+  <h1>Kanban Workflows</h1>
+  <p class="thought-date">December 6, 2026</p>
+
+  <h2>What is Kanban?</h2>
+  <p>
+    I&rsquo;ve seen a lot of teams struggle to keep work moving at a consistent pace. A proper Kanban
+    approach can help, but it&rsquo;s more nuanced than just using the &ldquo;Kanban board&rdquo; in your
+    project management tool.
+  </p>
+  <p>
+    Kanban is a <strong>pull</strong> system for moving work through the typical process: each person pulls
+    in new work only when they have room for it. This differs from traditional handoff processes, like
+    waterfall or Scrum, which are <strong>push</strong> systems: work is pushed to the next person as soon as
+    it&rsquo;s done, whether or not they&rsquo;re ready for it.
+  </p>
+  <p>
+    Think of a restaurant kitchen. A push kitchen cooks 50 burgers before anyone orders and hopes people
+    show up hungry. A pull kitchen starts a burger when an order comes in, so nothing sits under a heat lamp
+    going cold.
+  </p>
+
+  <h2>Push vs. pull in practice</h2>
+
+  <h3>Typical workflow</h3>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="../assets/images/kanban-typical-workflow-mobile.png" width="734" height="1292">
+      <img src="../assets/images/kanban-typical-workflow.png" alt="Typical workflow: five stages in a row. Planned work: ready for PM to write stories. Refined stories: ready for engineers to work. Developed stories: ready for QA testing. QA tested: ready for deployment. Code deployed." width="2543" height="416">
+    </picture>
+  </figure>
+  <p>
+    This matches the typical workflow of a software development team. Your team may use different names
+    for each stage, but work usually moves through this same flow.
+  </p>
+
+  <h3>Typical push process</h3>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="../assets/images/kanban-typical-push-mobile.png" width="734" height="1294">
+      <img src="../assets/images/kanban-typical-push.png" alt="Typical push process: eight sticky notes waiting at Planned work, four at Refined stories, one at Developed stories, one at QA tested, and none at Code deployed. Designers look sad, PMs look stressed, developers look anxious, QA testers look happy, and users are asleep." width="2543" height="723">
+    </picture>
+  </figure>
+  <p>
+    In a push process, work moves like it&rsquo;s on a conveyor belt: each person does their work in
+    isolation and then hands it off to the next person in line.
+  </p>
+  <p>
+    This is one of the better push processes I&rsquo;ve seen. Even here, designers don&rsquo;t see their
+    work pay off for months. PMs (product managers) are having tough conversations with the business about
+    why designed work hasn&rsquo;t been built yet. Developers have a huge backlog and are breaking their
+    backs to get it out. QA (quality assurance) is doing okay, but doesn&rsquo;t get new work very often.
+    And users have become accustomed to infrequent feature deliveries.
+  </p>
+
+  <h3>Broken push process</h3>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="../assets/images/kanban-broken-push-mobile.png" width="734" height="1294">
+      <img src="../assets/images/kanban-broken-push.png" alt="Broken push process: stacks of sticky notes pile up at Planned work and Refined stories, two notes sit at Developed stories, more pile up at QA tested, and none at Code deployed. Designers are crying, PMs are screaming, developers are dead, QA testers are anxious, and users are asleep." width="2543" height="723">
+    </picture>
+  </figure>
+  <p>Most of the time, this is what I see instead.</p>
+  <p>
+    To read the diagram, remember that each column holds work that&rsquo;s ready for the <em>next</em>
+    person, so wherever sticky notes pile up tells you who&rsquo;s backed up. Here, work is piling up while
+    it waits for PMs to write stories, for developers to build them, and for the team to deploy them.
+  </p>
+  <p>
+    When there&rsquo;s a bottleneck, the people at the bottleneck only feel the pain after work has
+    already piled up.
+  </p>
+  <p>
+    Designers don&rsquo;t see the benefit of their work for years. Everyone is mad at the PM. Developers
+    are drowning in work. QA may be struggling too, since these teams are often understaffed. And users
+    have been living with pain points in the application for months, or even years.
+  </p>
+
+  <h3>Kanban process</h3>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="../assets/images/kanban-kanban-mobile.png" width="734" height="1294">
+      <img src="../assets/images/kanban-kanban.png" alt="Kanban process: one sticky note at each of the five stages, from Planned work through Code deployed. Designers, PMs, developers, QA testers, and users are all smiling." width="2543" height="723">
+    </picture>
+  </figure>
+  <p>
+    Unlike a conveyor process that pushes the work downstream automatically, work in Kanban is
+    <strong>pulled</strong>. When a developer is about to need
+    more work, they tell the PM, &ldquo;I&rsquo;ll need more stories soon,&rdquo; and only then does the PM
+    <a href="../toolbox/story-writing.html">write the stories</a>.
+  </p>
+
+  <h3>Broken Kanban process</h3>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="../assets/images/kanban-broken-kanban-mobile.png" width="734" height="1294">
+      <img src="../assets/images/kanban-broken-kanban.png" alt="Broken Kanban process: one sticky note at Planned work, one at Refined stories, two at Developed stories, one stuck at QA tested, and nothing at Code deployed. Designers and PMs are smiling, developers look cool, QA testers are anxious, and users look neutral." width="2543" height="723">
+    </picture>
+  </figure>
+  <p>
+    This is the benefit of Kanban: when the process breaks, it&rsquo;s incredibly easy to spot and fix
+    before work piles up. It also leads to much more consistent output!
+  </p>
+  <p>
+    In this example, QA is struggling. Two finished stories are waiting in &ldquo;Developed stories&rdquo;
+    for QA to test them, and nothing new is making it through QA to deployment. The developer
+    notices quickly, because QA isn&rsquo;t picking up their finished work, so the developer&rsquo;s plate
+    never frees up.
+  </p>
+  <p>
+    This process comes from the Toyota Production System, often called &ldquo;lean manufacturing&rdquo;
+    (a name Western researchers gave it in the late 1980s). Toyota factories pioneered the
+    &ldquo;<a href="https://en.wikipedia.org/wiki/Andon_(manufacturing)" target="_blank" rel="noopener">andon cord</a>,&rdquo;
+    a cord workers pulled at their station when they spotted a problem with a part on the
+    assembly line. Managers and nearby workers would troubleshoot the problem together and find a fix to
+    make sure it didn&rsquo;t happen again, and only then restart the line.
+  </p>
+
+  <h2>How to set up Kanban for your team</h2>
+
+  <h3>WIP limits</h3>
+  <p>
+    WIP stands for &ldquo;work in progress.&rdquo; Use a Kanban board in your project management
+    software, and set a limit on how much work can sit in each column. In the example above, the developer
+    wouldn&rsquo;t be able to pull in a new ticket, because QA hadn&rsquo;t yet pulled the finished ticket
+    off their plate.
+  </p>
+
+  <h3>Get all tickets similarly sized</h3>
+  <p>
+    If every ticket is a different size, you&rsquo;ll get gaps in your flow. If your tickets are all
+    small (say, 2-point stories), they&rsquo;ll tend to move through each stage at a consistent pace.
+  </p>
+
+  <h3>Understand your throughput and your takt time</h3>
+  <ul>
+    <li><strong>Throughput</strong> is how often your team actually finishes a piece of work, like one story every two days.</li>
+    <li><strong>Takt time</strong> is how often you need to deliver a piece of work to keep up with customer demand.</li>
+  </ul>
+  <p>
+    Your goal is to get your throughput as close to your takt time as humanly possible, without falling
+    behind it. When they match, your team is working at a consistent, reliable pace, and your users are happy
+    with what they&rsquo;re receiving.
+  </p>
+
+  <h3>Balanced teaming and blameless support</h3>
+  <p>
+    When a WIP limit stops the flow of work, the whole team should swarm the problem together, just like
+    Toyota&rsquo;s andon cord. Every member of your team sees the problem from a different angle. Say a feature is turning out to be
+    harder than expected. You could bring in another engineer to help, redesign part of the solution, or
+    scrap the complexity altogether and look for new ways to reach the outcome you&rsquo;re after. Getting a
+    balance of opinions means you can make the best decision possible.
+  </p>
+  <p>
+    In the same scenario, if the developer is struggling because they&rsquo;re working in a new programming
+    language, that&rsquo;s okay! Support them: find someone to mentor them, and give them smaller, less
+    risky work in that language so they can grow. This is what teamwork looks like!
+  </p>
+
+  <h2>Where to start</h2>
+  <p>
+    You don&rsquo;t need to change everything at once. Start by setting WIP limits on your board, then
+    watch where work piles up. Wherever it does, that&rsquo;s your bottleneck, and that&rsquo;s where the
+    whole team should focus together.
+  </p>
+
+  <a class="back-link" href="../thoughts/">← Back to all thoughts</a>
+</main>
+
+<footer>
+  Product Toolbox compiled by Patrick Bagley
+</footer>
+
+<script src="../assets/theme.js"></script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "50a23dd4619d4e1d95b577c16a4d6a9a"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>
